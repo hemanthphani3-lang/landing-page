@@ -1,0 +1,21 @@
+{
+  "name": "KMC Clean City",
+  "short_name": "KMC Clean City",
+  "description": "A connected civic ecosystem for a cleaner Kakinada.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#123B69",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

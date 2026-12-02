@@ -1,0 +1,629 @@
+{
+  "brand": {
+    "name": "KMC Clean City",
+    "tagline": "A connected civic ecosystem for a cleaner Kakinada.",
+    "cspBadge": "Community Service Project · Kakinada Civic Ecosystem",
+    "cspDisclosure": "KMC Clean City is an independently engineered Community Service Project designed for Kakinada's urban sanitation workflow. It is not yet an officially endorsed, adopted, or municipal-operated service of the Kakinada Municipal Corporation."
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "languageLabel": "Select language",
+    "english": "English",
+    "telugu": "తెలుగు",
+    "opensNewTab": "Opens in a new tab",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFailed": "Copy unavailable",
+    "unavailable": "Unavailable",
+    "learnMore": "Learn more",
+    "backToHome": "Back to Home",
+    "lastUpdated": "Updated",
+    "conceptualLabel": "Conceptual Ecosystem Diagram — Not an application screenshot"
+  },
+  "nav": {
+    "ariaLabel": "Primary navigation",
+    "home": "Home",
+    "ecosystem": "Ecosystem",
+    "howItWorks": "How It Works",
+    "cityImpact": "City Impact",
+    "downloads": "Downloads",
+    "about": "About",
+    "contact": "Contact",
+    "downloadCitizen": "Download Citizen App",
+    "adminPortal": "Admin Portal"
+  },
+  "meta": {
+    "home": {
+      "title": "KMC Clean City | A Connected Civic Ecosystem for Kakinada",
+      "description": "Discover KMC Clean City, a connected civic ecosystem linking citizens, sanitation teams and administration to support waste reporting and cleaner urban spaces in Kakinada."
+    },
+    "ecosystem": {
+      "title": "Ecosystem Applications | KMC Clean City",
+      "description": "Explore the three connected applications in the KMC Clean City ecosystem: Klean Kakinada for citizens, KMC Sanitation Staff for field teams, and KMC Admin Portal for administration."
+    },
+    "howItWorks": {
+      "title": "How It Works | KMC Clean City",
+      "description": "Follow the five-step civic workflow from citizen waste reporting and officer review to sanitation team assignment, cleanup evidence, and verification."
+    },
+    "cityImpact": {
+      "title": "City Impact & Future Vision | KMC Clean City",
+      "description": "Understand how structured sanitation workflows, geographic insights, and ward-level planning can support long-term urban cleanliness in Kakinada."
+    },
+    "downloads": {
+      "title": "Download Center | KMC Clean City",
+      "description": "Inspect verified Android APK details, SHA-256 checksums, compatibility, and installation safety instructions for Klean Kakinada and KMC Sanitation Staff."
+    },
+    "about": {
+      "title": "About the Ecosystem | KMC Clean City",
+      "description": "Learn about the KMC Clean City Community Service Project connecting people, technology, and municipal sanitation coordination in Kakinada."
+    },
+    "contact": {
+      "title": "Contact & Support | KMC Clean City",
+      "description": "Find technical support contacts, application installation help, staff account guidance, and issue reporting channels for KMC Clean City."
+    },
+    "privacy": {
+      "title": "Privacy Policy | KMC Clean City",
+      "description": "Read accurate privacy practices covering citizen reports, GPS coordinates, cleanup photos, access control, and data subject rights across KMC Clean City."
+    },
+    "terms": {
+      "title": "Terms of Use | KMC Clean City",
+      "description": "Review acceptable use terms, role restrictions, and Community Service Project disclosures for KMC Clean City applications and this website."
+    },
+    "downloadSafety": {
+      "title": "Application Download & Safety Guide | KMC Clean City",
+      "description": "Verify APK SHA-256 checksums, understand Android installation permissions, and follow official distribution safety practices."
+    },
+    "accessibility": {
+      "title": "Accessibility Statement | KMC Clean City",
+      "description": "Read about WCAG 2.2 AA accessibility targets, keyboard support, and English/Telugu screen-reader design on the KMC Clean City website."
+    },
+    "notFound": {
+      "title": "Page Not Found | KMC Clean City",
+      "description": "The requested page could not be found on the KMC Clean City portal."
+    }
+  },
+  "hero": {
+    "eyebrow": "KMC Clean City · Kakinada Civic Ecosystem",
+    "headline": "Building a Cleaner Kakinada, Together.",
+    "supporting": "A connected civic ecosystem bringing citizens, sanitation teams and municipal administration together to improve waste reporting, sanitation coordination and urban cleanliness.",
+    "primaryCta": "Download Citizen App",
+    "secondaryCta": "Explore the Ecosystem",
+    "tertiaryCta": "Admin Portal",
+    "visualTitle": "Kakinada Coastal Civic Network",
+    "visualCaption": "Three dedicated interfaces connected to one auditable backend.",
+    "nodes": {
+      "citizen": "Klean Kakinada",
+      "citizenRole": "Citizen Reporting",
+      "admin": "KMC Admin Portal",
+      "adminRole": "Triage & Dispatch",
+      "staff": "KMC Sanitation Staff",
+      "staffRole": "Field Cleanup & Proof"
+    }
+  },
+  "ecosystem": {
+    "eyebrow": "Connected Architecture",
+    "heading": "One City. Three Connected Applications.",
+    "intro": "Instead of merging distinct responsibilities into a single generic tool, KMC Clean City provides three purpose-built applications coordinated through a single role-enforced PostgreSQL and PostGIS backend.",
+    "cards": {
+      "citizen": {
+        "name": "Klean Kakinada",
+        "badge": "Citizen Mobile App",
+        "description": "Give citizens a simple way to report waste locations, share photographs, submit location details and follow the progress of their reports.",
+        "features": [
+          "Report waste across 6 structured sanitation categories",
+          "Capture or attach photographs with local compression",
+          "Capture GPS coordinates with accuracy meter or adjust map pin manually",
+          "Receive a unique server tracking reference (KMC-YYYY-NNNNNN)",
+          "Track submitted reports with full status timeline and reopen support",
+          "Save offline drafts automatically and switch between English & Telugu"
+        ],
+        "cta": "Download Citizen App",
+        "note": "Verified email registration is required before submitting public waste reports."
+      },
+      "staff": {
+        "name": "KMC Sanitation Staff",
+        "badge": "Workforce Mobile App",
+        "description": "Equip sanitation personnel with a dedicated mobile application to receive assigned tasks, navigate to locations, document cleanup activities and submit completion evidence.",
+        "features": [
+          "Invite-only verified staff login",
+          "View assigned tasks prioritized by urgency and service window",
+          "Access report coordinates and launch external map navigation",
+          "Capture before-and-after cleanup photographs and complete checklists",
+          "View completed task history and supervisor rework instructions",
+          "Receive task assignment and verification status notifications",
+          "Durable offline SQLite sync queue with conflict and stale-task checks"
+        ],
+        "cta": "Download Staff App",
+        "notice": "Staff accounts are created by authorized administrators. Public registration is not available."
+      },
+      "admin": {
+        "name": "KMC Admin Portal",
+        "badge": "Municipal Operations Web",
+        "description": "A centralized administrative platform for authorized officials to review complaints, coordinate sanitation assignments, monitor operations and examine ward-level information.",
+        "features": [
+          "Complaint triage, verification, rejection, and duplicate linking",
+          "66-ward register and boundary governance with draft vs verified flags",
+          "MapLibre and PostGIS GIS control room for spatial visualization",
+          "Sanitation staff provisioning, transfers, and team management",
+          "Task assignment with optimistic concurrency protection",
+          "Before-and-after cleanup verification and rework queues",
+          "Operational analytics and role-audited CSV/JSON exports",
+          "Immutable audit logs, SLA controls, and two-factor authentication"
+        ],
+        "cta": "Open Admin Portal",
+        "notice": "Restricted to provisioned municipal administrators and supervisors. Authentication is handled directly on the portal."
+      }
+    }
+  },
+  "workflow": {
+    "eyebrow": "Operational Workflow",
+    "heading": "From Reporting to Resolution.",
+    "intro": "Every stage in the complaint lifecycle is explicitly reviewed and recorded in an auditable database state machine—never auto-assigned or auto-closed without human oversight.",
+    "flowSequenceLabel": "Citizen → Administration → Sanitation Team → Cleanup → Verification",
+    "steps": [
+      {
+        "step": "Step 1",
+        "actor": "Citizen",
+        "title": "Citizen reports",
+        "description": "A citizen identifies a waste location, selects a waste category, captures a photograph, confirms GPS or manual pin coordinates, and submits a report."
+      },
+      {
+        "step": "Step 2",
+        "actor": "Administration",
+        "title": "Administration reviews",
+        "description": "An authorized official inspects the incoming submission, checks location and photo details, links duplicates if needed, and verifies the report for action."
+      },
+      {
+        "step": "Step 3",
+        "actor": "Supervisor / Officer",
+        "title": "Sanitation team receives assignment",
+        "description": "An authorized administrator or supervisor assigns the verified task to an active sanitation team or field worker in the relevant ward scope."
+      },
+      {
+        "step": "Step 4",
+        "actor": "Sanitation Team",
+        "title": "Cleanup is performed",
+        "description": "Assigned personnel open the task, navigate to the reported site, carry out cleanup, complete required checklist steps, and upload before/after photos."
+      },
+      {
+        "step": "Step 5",
+        "actor": "Supervisor / Officer",
+        "title": "Completion is verified",
+        "description": "An independent supervisor or officer reviews the submitted cleanup evidence and either approves resolution or returns the task for rework."
+      }
+    ],
+    "accuracyNote": "Truthfulness guarantee: Report triage, team assignment, and completion verification are human-authorized steps enforced by server-side role permissions. Workers cannot approve their own cleanup submissions."
+  },
+  "impact": {
+    "eyebrow": "Why This Matters for Kakinada",
+    "heading": "More Than Waste Reporting. A Foundation for Better Urban Management.",
+    "intro": "A coordinated digital workflow can strengthen civic operations beyond one-off complaints. The outcomes below represent intended municipal and community benefits as the platform is evaluated and adopted.",
+    "disclaimer": "Note: These outcomes describe potential operational and environmental benefits intended by the system design—not measured historical reductions or claims of official municipal adoption.",
+    "benefits": [
+      {
+        "code": "A",
+        "title": "Better visibility of sanitation issues",
+        "summary": "Location-based reports with photographs can help identify where waste problems are occurring.",
+        "potential": "Potential benefit: Municipal teams can gain a more structured, verifiable overview of reported sanitation issues across neighborhoods."
+      },
+      {
+        "code": "B",
+        "title": "Better operational coordination",
+        "summary": "Digital task assignment can help coordinate work between officers, supervisors, and sanitation personnel.",
+        "potential": "Potential benefit: Less reliance on informal, disconnected messaging channels and clearer tracking of task progress."
+      },
+      {
+        "code": "C",
+        "title": "Understanding recurring waste locations",
+        "summary": "GIS-based spatial records can help highlight locations that repeatedly experience waste accumulation.",
+        "potential": "Potential benefit: Municipal planning can move beyond responding to isolated complaints and examine recurring accumulation patterns."
+      },
+      {
+        "code": "D",
+        "title": "Ward-level planning",
+        "summary": "Geographic and operational records can support ward-level review and resource comparison when verified official ward polygons are loaded.",
+        "potential": "Potential benefit: Officials can compare reported workload and operational requirements across Kakinada's wards once verified GIS boundaries are authorized."
+      },
+      {
+        "code": "E",
+        "title": "Greater citizen participation",
+        "summary": "A bilingual mobile reporting app with clear tracking updates makes it simpler for residents to report local concerns.",
+        "potential": "Potential benefit: Stronger civic engagement and transparent communication around submitted neighborhood issues."
+      },
+      {
+        "code": "F",
+        "title": "Data-informed municipal decisions",
+        "summary": "Structured historical timestamps, categories, and verification records can support operational trend analysis.",
+        "potential": "Potential benefit: Better-informed planning around collection routes, staffing schedules, and persistent sanitation hotspots."
+      },
+      {
+        "code": "G",
+        "title": "Environmental and public-space improvements",
+        "summary": "Organized reporting, timely cleanup verification, and rework accountability help address visible waste piles and blocked drains.",
+        "potential": "Potential benefit: Meaningful support for broader urban cleanliness and neighborhood environmental stewardship."
+      }
+    ]
+  },
+  "futureVision": {
+    "eyebrow": "Long-Term Urban Roadmap",
+    "heading": "Turning Local Reports into Citywide Insights.",
+    "intro": "KMC Clean City separates what already runs today from capabilities in pilot preparation and longer-term research possibilities.",
+    "progressionTitle": "Conceptual Information Progression",
+    "progressionSteps": [
+      "Individual Reports",
+      "Structured Municipal Data",
+      "Geographic Insights",
+      "Operational Planning",
+      "Better-Informed City Management"
+    ],
+    "tiers": {
+      "implemented": {
+        "title": "Available in Current Ecosystem",
+        "badge": "Implemented"
+      },
+      "in_development": {
+        "title": "Pilot Readiness & Configuration",
+        "badge": "In Preparation"
+      },
+      "future_possibility": {
+        "title": "Future Possibilities & Optional Research",
+        "badge": "Planned / Optional"
+      }
+    },
+    "items": {
+      "citizenGeotag": {
+        "title": "Geotagged Photo Reporting & Manual Pin Adjustment",
+        "summary": "Citizens capture photos, record GPS accuracy, adjust map pins manually, and receive unique tracking numbers."
+      },
+      "citizenOfflineDrafts": {
+        "title": "Offline Citizen Report Drafts",
+        "summary": "Local SQLite draft persistence preserves unsent waste reports during poor connectivity."
+      },
+      "stateMachine": {
+        "title": "12-State Auditable Complaint Lifecycle",
+        "summary": "Server-side PostgreSQL transitions enforce role checks, optimistic locking, and immutable audit trails."
+      },
+      "staffOfflineSync": {
+        "title": "Staff Offline Sync Queue & Evidence Capture",
+        "summary": "Field workers record checklists and before/after photos offline with stale-assignment conflict protection."
+      },
+      "gisControlRoom": {
+        "title": "MapLibre + PostGIS GIS Control Room",
+        "summary": "Admin operators inspect complaint locations, repeat sites, and the 66-ward draft register with unconfirmed-boundary flags."
+      },
+      "bilingualMobile": {
+        "title": "English & Telugu Mobile Interfaces",
+        "summary": "Both citizen and staff mobile apps support instant English and Telugu localization."
+      },
+      "wardVerification": {
+        "title": "Authorized KMC Ward Polygon & Locality Approval",
+        "summary": "Importing official Gazette boundaries so draft ward polygons can be formally marked verified by KMC."
+      },
+      "signedReleaseApks": {
+        "title": "Dedicated Release Keystore Signing",
+        "summary": "Release ARM packages are live for direct download; replacing the project's default Gradle signing key with a dedicated institutional upload keystore is planned prior to store distribution."
+      },
+      "pushTransports": {
+        "title": "Institutional Email, APNs & UnifiedPush Delivery",
+        "summary": "Connecting live SMTP, Apple Push, and non-Firebase Android UnifiedPush credentials for pilot operations."
+      },
+      "hotspotTrends": {
+        "title": "Recurring Hotspot & Seasonal Volume Insights",
+        "summary": "Examining multi-month spatial clusters and high-volume reporting periods to support preventive scheduling."
+      },
+      "advisoryResearch": {
+        "title": "Optional Advisory Intelligence Service",
+        "summary": "Decoupled Python research service for non-binding waste category hints and duplicate checks—core operations run independently without it."
+      },
+      "civicIntegrations": {
+        "title": "Authorized Municipal Service Integrations",
+        "summary": "Potential future interoperability with other authorized Kakinada civic infrastructure under municipal governance."
+      }
+    }
+  },
+  "downloads": {
+    "eyebrow": "Android Application Distribution",
+    "heading": "Download Center",
+    "intro": "Download the official KMC Clean City Android packages directly and verify their package metadata, SHA-256 checksums, and installation steps.",
+    "artifactSourceNote": "Artifact transparency: Package identifiers, sizes, ARM64/ARMv7 compatibility, and SHA-256 checksums below were measured directly from the release APKs hosted on this site. As configured in the upstream Gradle project, these pilot release packages are signed with the project's default signing configuration.",
+    "fields": {
+      "packageId": "Package ID",
+      "version": "Version",
+      "versionCode": "Version Code",
+      "fileSize": "APK Size",
+      "releaseDate": "Build Date",
+      "compatibility": "Android Compatibility",
+      "abis": "CPU Architectures",
+      "permissions": "App Permissions",
+      "artifactType": "Inspected Artifact",
+      "checksum": "SHA-256 Checksum",
+      "copyChecksum": "Copy SHA-256"
+    },
+    "artifactKinds": {
+      "pilot_debug_apk": "Pilot Debug Build (v1.0.0+1)",
+      "release_build_pilot_key": "Release APK (v1.0.0+1 · Pilot Key Signed)",
+      "signed_release_apk": "Signed Release APK"
+    },
+    "status": {
+      "available": "Direct Download Ready",
+      "pending": "Release APK Upload Pending",
+      "unavailableDetail": "No APK download URL is currently configured. Installers remain disabled rather than linking to a nonexistent file.",
+      "invalidUrlDetail": "The configured APK distribution URL did not pass HTTPS security validation. Please contact the maintainer."
+    },
+    "citizen": {
+      "name": "Klean Kakinada",
+      "subtitle": "Public Citizen Waste Reporting App",
+      "description": "Report waste locations with photographs and GPS or manual pin coordinates, track complaint milestones, and manage privacy requests in English or Telugu.",
+      "cta": "Download Klean Kakinada APK",
+      "ctaDisabled": "Citizen APK Pending Release Upload",
+      "targetFilename": "Target release file: klean-kakinada-v1.0.0.apk"
+    },
+    "staff": {
+      "name": "KMC Sanitation Staff",
+      "subtitle": "Sanitation Workforce Field App (Android label: Klean Kakinada Staff)",
+      "description": "Receive assigned sanitation tasks, launch site navigation, work offline with durable SQLite queues, and submit before/after cleanup evidence for verification.",
+      "notice": "This application is intended for authorized sanitation personnel. A valid staff account is required.",
+      "cta": "Download Staff APK",
+      "ctaDisabled": "Staff APK Pending Release Upload",
+      "targetFilename": "Target release file: kmc-sanitation-staff-v1.0.0.apk"
+    },
+    "guide": {
+      "heading": "Android APK Installation Guide",
+      "intro": "Once a verified APK download link is available on this page, follow these steps on your Android device:",
+      "steps": [
+        {
+          "title": "Tap the official download button",
+          "detail": "Use only the verified download CTA above on this official KMC Clean City Download Center."
+        },
+        {
+          "title": "Wait for the download to finish",
+          "detail": "Ensure the entire APK file finishes downloading over a stable connection before opening it."
+        },
+        {
+          "title": "Open the downloaded APK file",
+          "detail": "Tap the browser download notification or open your device Files / Downloads app and select the .apk package."
+        },
+        {
+          "title": "Allow installation from this source if prompted",
+          "detail": "Android may ask permission for your browser or file manager to install apps. Exact wording varies by Android version and phone manufacturer."
+        },
+        {
+          "title": "Complete installation",
+          "detail": "Review the requested app permissions (Camera, Location, Internet) and tap Install."
+        },
+        {
+          "title": "Sign in according to your role",
+          "detail": "Citizens can create and verify an account in Klean Kakinada. Sanitation personnel must sign in using an administrator-issued staff invitation or credentials."
+        }
+      ],
+      "securityHeading": "Download Verification & Device Safety",
+      "securityPoints": [
+        "Only install APK files downloaded directly from the verified official link published on this Download Center.",
+        "Keep Google Play Protect and Android device security protections enabled—never disable device security features.",
+        "Verify the downloaded file's SHA-256 checksum matches the hash listed above before installing."
+      ],
+      "checksumCommandLabel": "Verify SHA-256 on desktop before transferring to Android:",
+      "safetyPageLink": "Read full Download & Safety Guide"
+    },
+    "errorDialog": {
+      "title": "Download Currently Unavailable",
+      "body": "The signed release APK URL has not been published to this deployment yet. Please check back later or contact project support for pilot testing builds."
+    }
+  },
+  "adminAccess": {
+    "eyebrow": "Authorized Administration",
+    "heading": "KMC Admin Portal",
+    "subheading": "For authorized municipal administrators and officials.",
+    "description": "Access the administrative platform to review reports, coordinate sanitation operations and monitor municipal workflows.",
+    "cta": "Open Admin Portal",
+    "unavailableTitle": "Admin Portal URL Not Configured",
+    "unavailableBody": "This deployment does not currently have a valid HTTPS URL configured for VITE_ADMIN_PORTAL_URL. Please configure the deployed admin portal domain before launch.",
+    "invalidProtocolBody": "The configured Admin Portal URL was blocked because it does not use a valid HTTPS origin.",
+    "securityRules": [
+      "Public administrator registration is disabled.",
+      "Authentication, TOTP MFA, and ward-level authorization occur exclusively inside the KMC Admin Portal.",
+      "This informational landing site holds zero administrative privileges or database credentials."
+    ]
+  },
+  "about": {
+    "eyebrow": "About the Initiative",
+    "heading": "Connecting People, Technology and Municipal Action.",
+    "lead": "KMC Clean City is a connected digital ecosystem designed to improve the coordination of civic waste reporting and sanitation operations in Kakinada.",
+    "bodyParagraphs": [
+      "Urban sanitation depends on clear handoffs between residents who notice issues, administrators who prioritize and verify reports, and field sanitation teams who carry out and document cleanup.",
+      "Developed as a civic-technology Community Service Project (CSP) tailored to Kakinada's municipal domain, KMC Clean City separates citizen reporting, field workforce execution, and supervisory GIS operations into dedicated interfaces backed by a single auditable database.",
+      "All public claims on this website distinguish between working software capabilities in the prototype repository, items undergoing pilot preparation, and future institutional steps that require formal authorization from the Kakinada Municipal Corporation."
+    ],
+    "cspBox": {
+      "title": "Community Service Project & Governance Transparency",
+      "points": [
+        "Built as a student-engineered Community Service Project modeled on Kakinada's 66-ward municipal sanitation context.",
+        "Not currently an officially endorsed, adopted, or municipal-operated KMC service; formal municipal adoption requires KMC approval and verified GIS ward boundaries.",
+        "Zero Firebase dependencies: built cleanly on PostgreSQL, PostGIS, Row Level Security, React, TypeScript, and Flutter."
+      ]
+    },
+    "rolesHeading": "Who the Ecosystem Connects",
+    "roles": [
+      {
+        "title": "Citizens",
+        "description": "Report visible waste issues with photos and accurate location pins, and follow progress transparently."
+      },
+      {
+        "title": "Sanitation Personnel",
+        "description": "Receive structured assignments, work reliably even with weak mobile connectivity, and document before/after work."
+      },
+      {
+        "title": "Supervisors & Ward Officers",
+        "description": "Verify incoming complaints, link duplicates, assign teams, and independently verify completed cleanup evidence."
+      },
+      {
+        "title": "Municipal Administrators",
+        "description": "Monitor ward-level operations, SLA windows, audited exports, and geographic patterns via the GIS Control Room."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Support & Inquiries",
+    "heading": "Contact and Support",
+    "intro": "Reach the KMC Clean City project maintainer for technical support, installation guidance, website feedback, or reporting issues with this portal.",
+    "emailCard": {
+      "title": "Project & Technical Support Email",
+      "missingNotice": "Support email is not yet configured (VITE_SUPPORT_EMAIL). Supply an official project support email before public launch.",
+      "placeholderCaveat": "Current contact reflects the Community Service Project maintainer address configured for this build; replace with an official institutional helpdesk address prior to municipal handover."
+    },
+    "channels": [
+      {
+        "title": "Application Installation Help",
+        "description": "Need help verifying a SHA-256 checksum or allowing APK installation on Android? Check the Download Safety Guide or email support with your Android OS version and device model."
+      },
+      {
+        "title": "Staff Account Provisioning",
+        "description": "Sanitation staff accounts cannot be self-registered online. Field personnel should contact their supervisor or ward administrator to receive an official invitation."
+      },
+      {
+        "title": "Website Feedback & Issue Reporting",
+        "description": "Notice an accessibility barrier, Telugu translation issue, or broken link? Send details—including the page URL and browser—to the project support email."
+      }
+    ],
+    "noFakeFormNote": "Note: This static informational portal does not run an unverified web contact form. Use the direct email address above or the project repository for documented communication."
+  },
+  "privacy": {
+    "eyebrow": "Privacy & Data Protection",
+    "heading": "Privacy Policy",
+    "intro": "This policy accurately describes how information is handled across this KMC Clean City informational landing website and the connected mobile and administrative applications based on their actual implementation.",
+    "sections": [
+      {
+        "title": "1. Information Handled by This Landing Website",
+        "paragraphs": [
+          "This landing website is a static informational portal. It does not collect user accounts, does not host third-party advertising trackers, does not embed analytics telemetry scripts, and does not include Firebase or direct database credentials.",
+          "Your chosen interface language preference ('en' or 'te') is stored strictly locally in your browser's localStorage so pages remain in your chosen language across visits."
+        ]
+      },
+      {
+        "title": "2. Information Collected by Klean Kakinada (Citizen App)",
+        "paragraphs": [
+          "To prevent anonymous spam and allow status tracking, citizen registration collects your full name and email address (requiring email verification before login or submission).",
+          "When you submit a waste report, the app collects the selected waste category, optional description and landmark text, attached waste photographs, device GPS coordinates and accuracy metadata, and any manual map pin location you set."
+        ]
+      },
+      {
+        "title": "3. Information Collected by KMC Sanitation Staff App",
+        "paragraphs": [
+          "Staff access is provisioned solely by administrators via invitation tokens. The app records staff profile assignment metadata, device registration details for offline queue synchronization, GPS readings captured alongside field evidence, before/after cleanup photographs, and task checklist responses."
+        ]
+      },
+      {
+        "title": "4. How Photographs, Location, and Accounts Are Protected",
+        "paragraphs": [
+          "Waste photographs and cleanup evidence are stored in private, access-controlled storage buckets accessed via short-lived signed URLs rather than public image links.",
+          "Public nearby summary views in the Citizen App strip reporter personal identifiers (name, email, and phone). Server-side PostgreSQL Row Level Security (RLS) restricts private report access to the reporting citizen and authorized municipal roles within scope. Mobile manifests disable automatic Android cloud backup (allowBackup=false)."
+        ]
+      },
+      {
+        "title": "5. Data Subject Rights & Retention Status",
+        "paragraphs": [
+          "Verified citizens can submit data export, profile rectification, or account deletion requests directly inside the Citizen App under Profile → Privacy Settings (backed by the submit-data-subject-request workflow) or contact the project support email.",
+          "Data retention periods: Formal municipal retention schedules for complaint records, evidence images, and audit logs are documented as an open governance confirmation item (KMC-06) requiring written KMC policy approval prior to official municipal deployment."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "Legal & Governance",
+    "heading": "Terms of Use",
+    "intro": "Please read these terms governing use of the KMC Clean City informational website and associated ecosystem applications.",
+    "sections": [
+      {
+        "title": "1. Community Service Project Status",
+        "paragraphs": [
+          "KMC Clean City is developed as a Community Service Project prototype designed for Kakinada's urban sanitation domain. Unless formally adopted and announced by Kakinada Municipal Corporation, use of this website or pilot builds does not constitute an official municipal service guarantee or SLA commitment."
+        ]
+      },
+      {
+        "title": "2. Responsible Citizen Reporting",
+        "paragraphs": [
+          "Users of Klean Kakinada must submit truthful waste location reports and authentic photographs related to public sanitation. Uploading unrelated, unlawful, harassing, or intentionally fabricated media is prohibited and may result in account suspension."
+        ]
+      },
+      {
+        "title": "3. Workforce & Administrative Access Restrictions",
+        "paragraphs": [
+          "Access to KMC Sanitation Staff and KMC Admin Portal is strictly limited to authorized personnel with administrator-provisioned accounts. Attempting to bypass role checks, inspect unauthorized ward data, or tamper with APK packages is prohibited."
+        ]
+      },
+      {
+        "title": "4. External Links & Geographic Data Notice",
+        "paragraphs": [
+          "Draft ward labels and geometries shown inside the KMC Clean City system remain marked unconfirmed until verified official municipal GIS datasets are approved. External portal links are validated to open only configured HTTPS destinations."
+        ]
+      }
+    ]
+  },
+  "downloadSafety": {
+    "eyebrow": "Security & Integrity",
+    "heading": "Application Download and Safety Information",
+    "intro": "How to verify official KMC Clean City Android packages and protect your device during installation.",
+    "sections": [
+      {
+        "title": "1. Official Distribution Policy",
+        "paragraphs": [
+          "Install Klean Kakinada or KMC Sanitation Staff only from verified HTTPS links published on the KMC Clean City Download Center. Do not install re-shared APKs from messaging groups or unverified third-party mirrors."
+        ]
+      },
+      {
+        "title": "2. Inspecting SHA-256 Checksums",
+        "paragraphs": [
+          "Every APK listed in our Download Center displays its exact SHA-256 cryptographic checksum and file byte size. Comparing the SHA-256 hash of your downloaded file against the published hash confirms the package has not been altered or corrupted."
+        ]
+      },
+      {
+        "title": "3. Android Permissions & Play Protect",
+        "paragraphs": [
+          "Both Android apps request only Camera, Coarse/Fine Location, Internet, and Network State permissions needed for geotagged waste reporting and cleanup evidence. Never disable Google Play Protect or Android system security protections to install any software."
+        ]
+      },
+      {
+        "title": "4. Debug vs. Signed Release Builds",
+        "paragraphs": [
+          "When pilot debug artifacts are inspected during development, this website explicitly labels them as pilot debug builds and withholds public download links until signed release APKs are published through a verified distribution channel."
+        ]
+      }
+    ]
+  },
+  "accessibility": {
+    "eyebrow": "Inclusive Civic Design",
+    "heading": "Accessibility Statement",
+    "intro": "KMC Clean City aims to meet Web Content Accessibility Guidelines (WCAG) 2.2 Level AA so residents, sanitation workers, and officials across devices and assistive technologies can navigate effortlessly.",
+    "sections": [
+      {
+        "title": "1. Measures Implemented",
+        "paragraphs": [
+          "Semantic HTML5 landmarks (header, nav, main, footer), logical heading levels, a keyboard skip-to-content link, visible focus indicators, and minimum 44px touch targets across mobile and desktop controls.",
+          "Bilingual English and Telugu rendering with dynamic HTML lang attribute switching ('en' / 'te') and dedicated Noto Sans Telugu webfont loading for crisp screen-reader pronunciation and script legibility.",
+          "High-contrast color tokens calibrated on light backgrounds and full support for prefers-reduced-motion."
+        ]
+      },
+      {
+        "title": "2. Feedback & Assistance",
+        "paragraphs": [
+          "If you encounter any keyboard trap, contrast concern, or Telugu screen-reader issue on this website, please reach out via the Contact page with the page path and assistive technology used."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "productsHeading": "Ecosystem Applications",
+    "navigationHeading": "Navigation",
+    "legalHeading": "Legal & Safety",
+    "languageHeading": "Language",
+    "copyright": "© {{year}} KMC Clean City · Community Service Project for Kakinada. Not an official KMC portal unless formally authorized."
+  },
+  "notFound": {
+    "code": "404",
+    "heading": "Page Not Found",
+    "description": "The page you requested does not exist or may have moved. Use the links below to return to the KMC Clean City ecosystem.",
+    "cta": "Return to Home"
+  }
+}

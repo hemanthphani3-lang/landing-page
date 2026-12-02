@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Environment files (never commit local overrides)
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Test & audit artifacts
+coverage/
+playwright-report/
+test-results/
+lighthouse-report.*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+.vercel

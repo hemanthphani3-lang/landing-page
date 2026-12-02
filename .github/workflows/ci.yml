@@ -1,0 +1,38 @@
+name: KMC Clean City Landing CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  quality-and-tests:
+    name: Typecheck, Lint, Build, Unit & E2E Accessibility Checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run test
+      - run: npm run build
+      - name: Security guard — verify no secrets, service_role keys, or Firebase references
+        run: |
+          if grep -rnE "SUPABASE_SERVICE_ROLE_KEY|firebase_core|firebase_auth|firebase_messaging|fcm\.googleapis\.com" src/ public/ --exclude-dir=node_modules; then
+            echo "ERROR: Prohibited key or Firebase reference found!"
+            exit 1
+          fi
+          if git ls-files | grep -E '^\.env$|\.env\.local$|\.p8$|\.keystore$'; then
+            echo "ERROR: Secret/local env file committed to git!"
+            exit 1
+          fi
+      - name: Install Playwright Chromium & run E2E + axe-core WCAG checks
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
